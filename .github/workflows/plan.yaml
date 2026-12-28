@@ -36,7 +36,7 @@ jobs:
 
       - uses: aquaproj/aqua-installer@b8be739961814ee66b9e0d505f4d5de0d2eff047 # v4.1.2
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.7
 
       # 変更のあった作業ディレクトリを取得
       - uses: suzuki-shunsuke/tfaction@7e6ae7e4e2aa17f869f970f7fec8aa4b9de19138 # v2.3.5
@@ -71,7 +71,7 @@ jobs:
       - name: aquas install
         uses: aquaproj/aqua-installer@b8be739961814ee66b9e0d505f4d5de0d2eff047 # v4.1.2
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.7
 
       - name: Generate My Github token
         id: generate_token
